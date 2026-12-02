@@ -2,10 +2,12 @@
     padding-top: 50px;
 }
 
-.creds-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
+.certifications > .container > .section-title {
+    margin-bottom: 60px;
+}
+
+.credential-group {
+    margin-bottom: 70px;
 }
 
 .column-header {
@@ -21,32 +23,88 @@
     color: var(--text-accent);
 }
 
-.list-container {
-    display: flex;
-    flex-direction: column;
+.document-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.document-card {
+    background: var(--bg-card);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.document-card:hover {
+    border-color: var(--text-accent);
+    transform: translateY(-5px);
+    box-shadow: 0 0 24px var(--text-accent-glow);
+}
+
+.document-info {
+    padding: 24px;
+}
+
+.document-issuer {
+    color: var(--text-accent);
+    font-family: var(--font-mono);
+    font-size: 12px;
+}
+
+.document-info h4 {
+    margin: 8px 0;
+    font-size: 17px;
+}
+
+.document-date,
+.document-description {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.document-description {
+    margin-top: 10px;
+}
+
+.document-link {
+    display: inline-flex;
+    margin-top: 16px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+}
+
+.achievements-group {
+    margin-bottom: 0;
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 15px;
 }
 
-.list-item {
+.achievement-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 20px;
     background: var(--bg-card);
     backdrop-filter: blur(10px);
     border: 1px solid var(--glass-border);
     border-radius: 8px;
-    padding: 16px 20px;
-    display: flex;
-    align-items: center;
-    gap: 15px;
     font-size: 15px;
     transition: var(--transition);
 }
 
-.list-item:hover {
+.achievement-item:hover {
     border-color: var(--text-accent);
-    transform: translateX(10px);
-    box-shadow: 0 0 20px var(--text-accent-glow);
+    transform: translateY(-3px);
 }
 
 .bullet {
+    flex: 0 0 6px;
     width: 6px;
     height: 6px;
     background-color: var(--text-accent);
@@ -54,8 +112,9 @@
     box-shadow: 0 0 10px var(--text-accent);
 }
 
-@media (max-width: 992px) {
-    .creds-grid {
+@media (max-width: 480px) {
+    .document-grid,
+    .achievements-grid {
         grid-template-columns: 1fr;
     }
 }

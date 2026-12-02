@@ -14,15 +14,15 @@ const Hero = () => {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8 }}
                 >
-                    <p className="hero-greeting highlight">Creative Developer</p>
+                    <p className="hero-greeting highlight">Aspiring Software Engineer</p>
                     <h1 className="hero-name main-title">I'M <br /><span className="text-glow">CHOWDARY MOHAMMAD FAWAZ</span></h1>
                     <div className="hero-tagline">
                         <span className="tagline-badge">Computer Science Student</span>
                         <span className="tagline-divider">|</span>
-                        <span className="tagline-badge">Aspiring Machine Learning Engineer</span>
+                        <span className="tagline-badge">Software Engineering</span>
                     </div>
                     <p className="hero-description mission-text">
-                        Exploring data, training models, and turning ideas into intelligent real-world solutions.
+                        Final-year CSE student with experience building full-stack web applications and AI/ML solutions.
                     </p>
 
 
@@ -51,8 +51,8 @@ const Hero = () => {
                             <code>
                                 <span className="keyword">class</span> <span className="class-name">Fawaz</span> <span className="keyword">extends</span> <span className="class-name">Developer</span> {'{'} <br />
                                 &nbsp;&nbsp;<span className="constructor">constructor</span>() {'{'} <br />
-                                &nbsp;&nbsp;&nbsp;&nbsp;<span className="property">this.skills</span> = [<span className="string">'Java'</span>, <span className="string">'React'</span>, <span className="string">'Python'</span>]; <br />
-                                &nbsp;&nbsp;&nbsp;&nbsp;<span className="property">this.passion</span> = <span className="string">'Building Products'</span>; <br />
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span className="property">this.skills</span> = [<span className="string">'Java'</span>, <span className="string">'C'</span>, <span className="string">'JavaScript'</span>]; <br />
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span className="property">this.passion</span> = <span className="string">'Building Software & AI'</span>; <br />
                                 &nbsp;&nbsp;{'}}'}
                             </code>
                         </div>

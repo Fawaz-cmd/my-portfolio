@@ -67,6 +67,14 @@
 
 .menu-btn {
     display: none;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.menu-btn:focus-visible {
+    outline: 2px solid var(--text-accent);
+    outline-offset: 4px;
 }
 
 @media (max-width: 768px) {
@@ -94,7 +102,33 @@
     }
 
     .menu-btn {
+        position: relative;
+        z-index: 1001;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        padding: 8px;
+    }
+
+    .menu-btn .bar {
         display: block;
+        width: 24px;
+        height: 2px;
+        border-radius: 2px;
+        background: var(--text-accent);
+        transition: var(--transition);
+    }
+
+    .menu-btn[aria-expanded="true"] .bar:first-child {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-btn[aria-expanded="true"] .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-btn[aria-expanded="true"] .bar:last-child {
+        transform: translateY(-7px) rotate(-45deg);
     }
 
     .nav-links.active {

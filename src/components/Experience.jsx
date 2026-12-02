@@ -1,31 +1,40 @@
 
 import { motion } from 'framer-motion'; // eslint-disable-line no-unused-vars
-import { FaBriefcase, FaCalendarAlt, FaExternalLinkAlt } from 'react-icons/fa';
+import { FaCalendarAlt } from 'react-icons/fa';
 import './Experience.css';
 
 const Experience = () => {
     const experiences = [
         {
-            company: "Incuxai (IIT Hyderabad)",
-            role: "Generative AI Intern",
-            period: "Internship",
+            company: "Datavalley",
+            role: "Foundations of AI & ML Intern",
+            period: "Dec 2025 - Mar 2026",
             description: [
-                "Worked on cutting-edge Generative AI models and applications.",
-                "Gained hands-on experience in LLMs and prompt engineering.",
-                "Collaborated with experts to optimize model performance."
+                "Engineered and evaluated supervised and unsupervised AI/ML workflows over a four-month internship.",
+                "Applied data preprocessing and model-training pipelines to structured datasets."
             ],
-            tech: ["Python", "LLMs", "Generative AI"]
+            tech: ["AI & ML", "Data Preprocessing", "Model Training"],
+            certificate: "/certificates/datavalley-ai-ml-internship.jpeg"
         },
         {
-            company: "Datavalley",
-            role: "AI & ML Intern",
-            period: "Internship",
+            company: "Incuxai",
+            role: "Full Stack Web Development Intern",
+            period: "Nov 2025 - Jan 2026",
             description: [
-                "Explored the foundations of Artificial Intelligence and Machine Learning.",
-                "Built understanding of core algorithms and data preprocessing.",
-                "Implemented various ML models for predictive analysis."
+                "Built responsive full-stack web modules integrating HTML, CSS, and JavaScript interfaces with backend API endpoints and database workflows.",
+                "Worked on an Internship Management Portal."
             ],
-            tech: ["Python", "Sklearn", "Pandas"]
+            tech: ["HTML", "CSS", "JavaScript", "APIs", "Databases"],
+            certificate: "/certificates/incuxai-full-stack-internship.jpeg"
+        },
+        {
+            company: "SmartBridge Educational Services",
+            role: "Virtual Intern in AI & ML",
+            period: "Short-term virtual internship",
+            description: [
+                "Implemented applied machine-learning models and completed structured AI/ML exercises focused on model training, evaluation, and feature analysis."
+            ],
+            tech: ["AI & ML", "Model Training", "Feature Analysis"]
         }
     ];
 
@@ -72,6 +81,11 @@ const Experience = () => {
                                 <span key={i}>{t}</span>
                             ))}
                         </div>
+                        {exp.certificate && (
+                            <a className="btn exp-certificate" href={exp.certificate} target="_blank" rel="noopener noreferrer">
+                                View certificate
+                            </a>
+                        )}
                     </motion.div>
                 ))}
             </div>

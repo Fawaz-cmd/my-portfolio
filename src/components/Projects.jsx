@@ -1,27 +1,27 @@
 
 import { motion } from 'framer-motion'; // eslint-disable-line no-unused-vars
-import { FaGithub, FaExternalLinkAlt, FaFolder, FaRegFolder } from 'react-icons/fa';
+import { FaGithub, FaRegFolder } from 'react-icons/fa';
 import './Projects.css';
 
 const Projects = () => {
     const projects = [
         {
-            title: "Image to QR Generator",
-            description: "A high-performance tool that converts uploaded images into scannable QR codes instantly. Features a clean UI and efficient processing algorithms.",
-            tags: ["React", "JavaScript", "QR Lib", "CSS3"],
-            links: { demo: "#", code: "https://github.com/Fawaz-cmd" }
+            title: "HirePilot AI",
+            description: "An AI-powered resume analyzer that parses candidate profiles, recommends best-fit skills and target job roles, and conducts automated mock interviews.",
+            tags: ["AI", "Resume Analysis", "Mock Interviews"],
+            links: { code: "https://github.com/Fawaz-cmd" }
         },
         {
-            title: "Weather Info System",
-            description: "Real-time weather tracking application using geolocation and pincodes. Integrates multiple APIs for accurate forecasting and data visualization.",
-            tags: ["Python", "Rest API", "Data Analysis"],
-            links: { demo: "#", code: "https://github.com/Fawaz-cmd" }
+            title: "AeroMouse",
+            description: "A camera-supported computer-vision interface for touchless, real-time cursor control, including mouse clicks and scrolling through finger-gesture tracking.",
+            tags: ["Computer Vision", "Gesture Tracking", "Human-Computer Interaction"],
+            links: { code: "https://github.com/Fawaz-cmd" }
         },
         {
-            title: "AI Talent Assessment",
-            description: "An intelligent system analyzing sports performance metrics. Uses machine learning models to provide actionable insights and improvement plans for athletes.",
-            tags: ["Python", "scikit-learn", "Data Science", "AI"],
-            links: { demo: "#", code: "https://github.com/Fawaz-cmd" }
+            title: "AI Sports Talent Assessment App",
+            description: "An AI-driven sports analytics application that evaluates athlete performance metrics and generates actionable training recommendations.",
+            tags: ["AI & ML", "Sports Analytics", "Performance Assessment"],
+            links: { code: "https://github.com/Fawaz-cmd" }
         }
     ];
 
@@ -53,11 +53,8 @@ const Projects = () => {
                                 <FaRegFolder />
                             </div>
                             <div className="card-links">
-                                <a href={project.links.code} target="_blank" rel="noopener noreferrer" aria-label="GitHub Link">
+                                <a href={project.links.code} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
                                     <FaGithub />
-                                </a>
-                                <a href={project.links.demo} target="_blank" rel="noopener noreferrer" aria-label="External Link">
-                                    <FaExternalLinkAlt />
                                 </a>
                             </div>
                         </div>

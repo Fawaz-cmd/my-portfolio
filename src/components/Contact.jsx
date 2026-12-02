@@ -1,5 +1,5 @@
 
-import { motion } from 'framer-motion';
+import { motion } from 'framer-motion'; // eslint-disable-line no-unused-vars
 import { FaEnvelope, FaPhoneAlt } from 'react-icons/fa';
 import './Contact.css';
 
@@ -19,7 +19,7 @@ const Contact = () => {
                 <h2 className="big-heading">Get In Touch</h2>
 
                 <p className="contact-text">
-                    I'm currently looking for new opportunities as a Machine Learning Engineer.
+                    I'm currently looking for software engineering opportunities.
                     Whether you have a question or just want to say hi, my inbox is always open!
                 </p>
 

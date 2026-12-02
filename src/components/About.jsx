@@ -8,17 +8,11 @@ const About = () => {
         {
             school: "G. Pullaiah College of Engineering and Technology",
             degree: "B.Tech in CSE",
-            year: "2024 - 2027",
+            year: "2023 - 2027",
             grade: "CGPA: 8.5"
         },
         {
-            school: "IGNOU",
-            degree: "B.Com",
-            year: "2023 - 2026",
-            grade: null
-        },
-        {
-            school: "Narayana Junior College",
+            school: "Narayana Junior College N-120",
             degree: "Intermediate",
             year: "2021 - 2023",
             grade: "CGPA: 9.0"
@@ -26,10 +20,11 @@ const About = () => {
     ];
 
     const skills = [
-        { category: "Languages", items: ["Java", "C", "Python", "JavaScript"] },
-        { category: "Web Technologies", items: ["React", "Node.js", "HTML5", "CSS3", "Tailwind"] },
-        { category: "Core Concepts", items: ["Data Structures", "Algorithms", "DBMS", "OS", "OOP"] },
-        { category: "Tools", items: ["Git", "GitHub", "VS Code", "Linux"] }
+        { category: "Languages", items: ["Java", "C"] },
+        { category: "Web Development", items: ["HTML", "CSS", "JavaScript"] },
+        { category: "Core Subjects", items: ["Data Structures", "OOP", "DBMS", "Operating Systems", "Computer Networks", "ADSA"] },
+        { category: "AI & Machine Learning", items: ["AI & ML Fundamentals", "Model Training", "Model Evaluation", "Feature Analysis"] },
+        { category: "Tools", items: ["Git", "VS Code"] }
     ];
 
     return (

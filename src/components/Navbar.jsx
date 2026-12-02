@@ -20,16 +20,24 @@ const Navbar = () => {
                     &lt;Fawaz /&gt;
                 </a>
 
-                <div className={`nav-links ${isOpen ? 'active' : ''}`}>
+                <div id="primary-navigation" className={`nav-links ${isOpen ? 'active' : ''}`}>
                     <a href="#home" onClick={() => setIsOpen(false)}>Home</a>
                     <a href="#about" onClick={() => setIsOpen(false)}>About</a>
                     <a href="#experience" onClick={() => setIsOpen(false)}>Experience</a>
                     <a href="#projects" onClick={() => setIsOpen(false)}>Work</a>
+                    <a href="#certifications" onClick={() => setIsOpen(false)}>Credentials</a>
                     <a href="#contact" onClick={() => setIsOpen(false)}>Contact</a>
                     <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="nav-cta btn" onClick={() => setIsOpen(false)}>Resume</a>
                 </div>
 
-                <button className="menu-btn" onClick={() => setIsOpen(!isOpen)}>
+                <button
+                    className="menu-btn"
+                    type="button"
+                    aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
+                    aria-expanded={isOpen}
+                    aria-controls="primary-navigation"
+                    onClick={() => setIsOpen(!isOpen)}
+                >
                     <span className="bar"></span>
                     <span className="bar"></span>
                     <span className="bar"></span>
