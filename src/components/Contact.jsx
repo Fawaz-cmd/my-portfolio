@@ -34,7 +34,7 @@ const Contact = () => {
                     </div>
                 </div>
 
-                <a href="mailto:fawazcmd834@gmail.com" className="btn btn-large">Say Hello</a>
+                <a href="sms:+918341563005" className="btn btn-large">Say Hello</a>
             </motion.div>
 
             <footer className="footer">
